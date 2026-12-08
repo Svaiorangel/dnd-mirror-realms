@@ -1,0 +1,6 @@
+node_modules/
+dist/
+raw_models/
+tests/screenshots/
+.DS_Store
+*.log

@@ -1,0 +1,292 @@
+{
+  "timestamp": "2026-12-08T05:44:46.761435+00:00",
+  "url": "http://127.0.0.1:4173",
+  "overallPass": true,
+  "passedGates": 10,
+  "totalGates": 10,
+  "gates": {
+    "G1": {
+      "pass": true,
+      "name": "Zero Console / WebGL / Network Errors",
+      "details": {
+        "pageErrorCount": 0,
+        "consoleErrorCount": 0,
+        "webglWarningCount": 0,
+        "failedRequestCount": 0,
+        "ignoredFavicon404Count": 0
+      }
+    },
+    "G2": {
+      "pass": true,
+      "name": "PBR Lighting, Shadows & sRGB Hygiene",
+      "details": {
+        "ok": true,
+        "drawCalls": 50,
+        "triangles": 167067,
+        "programs": 22,
+        "environment": true,
+        "shadowMap": true,
+        "shadowCasters": 27,
+        "meshCount": 360,
+        "toneMapping": 4,
+        "isACESFilmic": true,
+        "colorMapsNotSRGB": [],
+        "audioUnlocked": true,
+        "spawnPixels": {
+          "ok": true,
+          "width": 1280,
+          "height": 720,
+          "meanLuma": 200.82,
+          "lumaSpread": 228.46,
+          "nonDarkRatio": 1.0,
+          "nonBlack": true
+        }
+      }
+    },
+    "G3": {
+      "pass": true,
+      "name": "WebGL Context Loss Recovery",
+      "details": {
+        "ok": true,
+        "drawCallsAfterRestore": 50,
+        "restoredPixels": {
+          "ok": true,
+          "width": 1280,
+          "height": 720,
+          "meanLuma": 201.03,
+          "lumaSpread": 228.46,
+          "nonDarkRatio": 1.0,
+          "nonBlack": true
+        },
+        "newErrors": 0
+      }
+    },
+    "G4": {
+      "pass": true,
+      "name": "Skeletal AnimationMixer Playback",
+      "details": {
+        "hasSkeletalClips": true,
+        "heroBoneCount": 28,
+        "advancedMixers": [
+          "hero",
+          "sanctuary_sage"
+        ],
+        "observedStates": [
+          "Dash",
+          "Idle",
+          "Run",
+          "SpellCast"
+        ],
+        "dialogueModeSeen": true,
+        "dialogueMusicDuckDb": -10,
+        "postDialogueMusicDuckDb": 0
+      }
+    },
+    "G5": {
+      "pass": true,
+      "name": "Ground-Sweep Mirror Portal Transition",
+      "details": {
+        "lightEnv": {
+          "bg": "c7c8e6",
+          "fog": "cbe4e2",
+          "stem": "LIGHT_SANCTUARY"
+        },
+        "mirrorEnv": {
+          "bg": "130d24",
+          "fog": "27173d",
+          "stem": "BOSS_ARENA",
+          "worldAttr": "mirror"
+        },
+        "paletteChanged": true,
+        "mirrorBorderActive": true,
+        "enemiesCount": 2,
+        "hasBoss": true,
+        "audioSwapped": true,
+        "returnWorldOk": true,
+        "returnBorderCleared": true,
+        "returnStemOk": true
+      }
+    },
+    "G6": {
+      "pass": true,
+      "name": "Combat, White Hit-Flash, Overlapping Hitstop & CCD Projectiles",
+      "details": {
+        "beforeTotalHp": 620,
+        "afterTotalHp": 561,
+        "hpDropped": true,
+        "hitstopBefore": 0,
+        "hitstopAfter": 4,
+        "timeScaleAfter": 1,
+        "enemyMixersActive": [
+          "sanctuary_sage",
+          "enemy_shadow_goblin_1",
+          "enemy_shadow_drake_hound_2",
+          "mirror_boss_knight"
+        ]
+      }
+    },
+    "G7": {
+      "pass": true,
+      "name": "Boss Crimson Shield Shatter, Telegraphs & Vine-Bound Chest Unlock",
+      "details": {
+        "initialShieldHp": 85,
+        "hadShield": true,
+        "shieldShattered": true,
+        "postShatterState": "STAGGER_VULNERABLE",
+        "phase2Value": 2,
+        "reachedPhase2": true,
+        "vinesIntactAfterDefeat": false,
+        "vinesShattered": true
+      }
+    },
+    "G8": {
+      "pass": true,
+      "name": "D20 Natural 20 Roll, Chest God-Ray Reveal & Full Replay Reset",
+      "details": {
+        "d20Canvas": {
+          "found": true,
+          "is2d": true,
+          "w": 184,
+          "h": 184,
+          "nonZeroAlpha": 4354
+        },
+        "d20MusicDuckDb": -10,
+        "hasNat20Badge": true,
+        "eggVisible": true,
+        "victoryMode": "VICTORY",
+        "replayClicked": {
+          "clicked": true,
+          "text": "🔄 tekrar oyna"
+        },
+        "postReset": {
+          "activeWorld": "LIGHT_SANCTUARY",
+          "mode": "PLAYING",
+          "hp": 120,
+          "maxHp": 120,
+          "vinesIntact": true,
+          "mirrorBorderActive": false
+        },
+        "resetOk": true
+      }
+    },
+    "G9": {
+      "pass": true,
+      "name": "Performance & Render Budget Snapshot",
+      "details": {
+        "render": {
+          "drawCalls": 50,
+          "triangles": 167067,
+          "geometries": 77,
+          "textures": 51,
+          "programs": 24
+        },
+        "perf": {
+          "avgFrameMs": 16.667,
+          "p95FrameMs": 16.667,
+          "p99FrameMs": 16.667,
+          "avgSimMs": 0.083,
+          "p95SimMs": 0.1,
+          "fps": 60,
+          "sampleCount": 90
+        },
+        "peaks": {
+          "drawCalls": 50,
+          "triangles": 167067,
+          "programs": 24
+        }
+      }
+    },
+    "G10": {
+      "pass": true,
+      "name": "Multi-Viewport Responsiveness & Accessibility",
+      "details": {
+        "desktop": {
+          "vw": 1280,
+          "vh": 720,
+          "overflowX": false,
+          "overflowY": false,
+          "inputMode": "desktop",
+          "worldAttr": "light",
+          "visibleControls": 8,
+          "clipped": [],
+          "undersizedTouch": [],
+          "overlaps": []
+        },
+        "portrait": {
+          "vw": 390,
+          "vh": 844,
+          "overflowX": false,
+          "overflowY": false,
+          "inputMode": "touch",
+          "worldAttr": "light",
+          "visibleControls": 6,
+          "clipped": [],
+          "undersizedTouch": [],
+          "overlaps": []
+        },
+        "portraitD20": {
+          "vw": 390,
+          "vh": 844,
+          "overflowX": false,
+          "overflowY": false,
+          "inputMode": "desktop",
+          "worldAttr": "light",
+          "visibleControls": 3,
+          "clipped": [],
+          "undersizedTouch": [],
+          "overlaps": []
+        },
+        "landscape": {
+          "vw": 844,
+          "vh": 390,
+          "overflowX": false,
+          "overflowY": false,
+          "inputMode": "touch",
+          "worldAttr": "light",
+          "visibleControls": 6,
+          "clipped": [],
+          "undersizedTouch": [],
+          "overlaps": []
+        },
+        "landscapeD20": {
+          "vw": 844,
+          "vh": 390,
+          "overflowX": false,
+          "overflowY": false,
+          "inputMode": "desktop",
+          "worldAttr": "light",
+          "visibleControls": 3,
+          "clipped": [],
+          "undersizedTouch": [],
+          "overlaps": []
+        },
+        "accessibility": {
+          "mutedOnOk": true,
+          "mutedOffOk": true
+        }
+      }
+    }
+  },
+  "screenshots": [
+    "/home/antigravity/dnd-mirror-realms/tests/screenshots/01-light-sanctuary-spawn.png",
+    "/home/antigravity/dnd-mirror-realms/tests/screenshots/02-hero-locomotion-dash.png",
+    "/home/antigravity/dnd-mirror-realms/tests/screenshots/03-npc-dialogue-focus.png",
+    "/home/antigravity/dnd-mirror-realms/tests/screenshots/04-mirror-wave-midtransition.png",
+    "/home/antigravity/dnd-mirror-realms/tests/screenshots/05-mirror-combat-hitflash.png",
+    "/home/antigravity/dnd-mirror-realms/tests/screenshots/06-boss-crimson-shield-telegraph.png",
+    "/home/antigravity/dnd-mirror-realms/tests/screenshots/07-d20-roll-sunburst.png",
+    "/home/antigravity/dnd-mirror-realms/tests/screenshots/08a-chest-egg-godray.png",
+    "/home/antigravity/dnd-mirror-realms/tests/screenshots/08-chest-vines-godray-victory.png",
+    "/home/antigravity/dnd-mirror-realms/tests/screenshots/09-hud-portrait-390x844.png",
+    "/home/antigravity/dnd-mirror-realms/tests/screenshots/07b-d20-roll-sunburst-portrait-390x844.png",
+    "/home/antigravity/dnd-mirror-realms/tests/screenshots/10-hud-landscape-844x390.png",
+    "/home/antigravity/dnd-mirror-realms/tests/screenshots/07c-d20-roll-sunburst-landscape-844x390.png"
+  ],
+  "errors": {
+    "pageErrors": [],
+    "consoleErrors": [],
+    "webglWarnings": [],
+    "failedRequests": [],
+    "ignoredFavicon404": []
+  }
+}

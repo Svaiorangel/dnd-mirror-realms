@@ -1,0 +1,28 @@
+{
+  "name": "dnd-mirror-realms",
+  "version": "1.0.0",
+  "private": true,
+  "description": "D&D: Ayna Diyarları — Gölge Kulesi. Standalone 3D WebGL2 dual-world action-adventure built with Three.js, Vite, and Meshy Pro rigged 3D assets.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview --host --port 4173",
+    "merge-clips": "node scripts/merge-character-clips.mjs",
+    "optimize-glbs": "node scripts/optimize-glbs.mjs",
+    "verify": "node tests/verify-game.mjs",
+    "perf": "node tests/perf-budget.mjs"
+  },
+  "dependencies": {
+    "three": "^0.175.0"
+  },
+  "devDependencies": {
+    "@gltf-transform/cli": "^4.0.0",
+    "@gltf-transform/core": "^4.0.0",
+    "@gltf-transform/extensions": "^4.0.0",
+    "@gltf-transform/functions": "^4.0.0",
+    "meshoptimizer": "^0.22.0",
+    "sharp": "^0.33.5",
+    "vite": "^6.2.0"
+  }
+}

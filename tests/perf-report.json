@@ -1,0 +1,146 @@
+{
+  "timestamp": "2026-12-08T05:44:46.040918+00:00",
+  "url": "http://127.0.0.1:4173",
+  "overallPass": true,
+  "budgets": {
+    "maxSimMsP95": 8,
+    "maxDrawCalls": 120,
+    "maxTriangles": 180000,
+    "maxPrograms": 25,
+    "warmupFrames": 60,
+    "sampleFrames": 180,
+    "portalRoundTrips": 3,
+    "replayResets": 2
+  },
+  "summary": {
+    "lightP95SimMs": 0.2,
+    "mirrorBossP95SimMs": 3.2,
+    "maxP95SimMs": 3.2,
+    "maxDrawCalls": 68,
+    "maxTriangles": 178314,
+    "maxPrograms": 22,
+    "portalGeoDelta": 0,
+    "portalTexDelta": 0,
+    "resetGeoDelta": 0,
+    "resetTexDelta": 0,
+    "pageErrorCount": 0,
+    "consoleErrorCount": 0
+  },
+  "checks": {
+    "p95SimMsWithinBudget": true,
+    "drawCallsWithinBudget": true,
+    "trianglesWithinBudget": true,
+    "programsWithinBudget": true,
+    "zeroPortalGeometryLeak": true,
+    "zeroPortalTextureLeak": true,
+    "zeroResetGeometryLeak": true,
+    "zeroResetTextureLeak": true,
+    "zeroRuntimeErrors": true
+  },
+  "lightSanctuary180": {
+    "frames": 180,
+    "perf": {
+      "avgFrameMs": 16.667,
+      "p95FrameMs": 16.667,
+      "p99FrameMs": 16.667,
+      "avgSimMs": 0.062,
+      "p95SimMs": 0.2,
+      "fps": 60,
+      "sampleCount": 180
+    },
+    "render": {
+      "drawCalls": 46,
+      "triangles": 148279,
+      "geometries": 34,
+      "textures": 27,
+      "programs": 22
+    },
+    "peaks": {
+      "drawCalls": 46,
+      "triangles": 148279,
+      "programs": 22
+    }
+  },
+  "mirrorBossArena180": {
+    "frames": 180,
+    "perf": {
+      "avgFrameMs": 16.667,
+      "p95FrameMs": 16.667,
+      "p99FrameMs": 16.667,
+      "avgSimMs": 0.516,
+      "p95SimMs": 3.2,
+      "fps": 60,
+      "sampleCount": 180
+    },
+    "render": {
+      "drawCalls": 54,
+      "triangles": 177878,
+      "geometries": 68,
+      "textures": 47,
+      "programs": 22
+    },
+    "peaks": {
+      "drawCalls": 68,
+      "triangles": 178314,
+      "programs": 22
+    }
+  },
+  "portalRoundTrips": [
+    {
+      "geometries": 71,
+      "textures": 47,
+      "programs": 22,
+      "drawCalls": 51,
+      "triangles": 167069,
+      "activeWorld": "LIGHT_SANCTUARY",
+      "mode": "PLAYING",
+      "trip": 1
+    },
+    {
+      "geometries": 71,
+      "textures": 47,
+      "programs": 22,
+      "drawCalls": 66,
+      "triangles": 167099,
+      "activeWorld": "LIGHT_SANCTUARY",
+      "mode": "PLAYING",
+      "trip": 2
+    },
+    {
+      "geometries": 71,
+      "textures": 47,
+      "programs": 22,
+      "drawCalls": 50,
+      "triangles": 167067,
+      "activeWorld": "LIGHT_SANCTUARY",
+      "mode": "PLAYING",
+      "trip": 3
+    }
+  ],
+  "replayResets": [
+    {
+      "geometries": 71,
+      "textures": 47,
+      "programs": 22,
+      "drawCalls": 50,
+      "triangles": 167067,
+      "activeWorld": "LIGHT_SANCTUARY",
+      "mode": "PLAYING",
+      "reset": 1
+    },
+    {
+      "geometries": 71,
+      "textures": 47,
+      "programs": 22,
+      "drawCalls": 52,
+      "triangles": 168195,
+      "activeWorld": "LIGHT_SANCTUARY",
+      "mode": "PLAYING",
+      "reset": 2
+    }
+  ],
+  "errors": {
+    "pageErrors": [],
+    "consoleErrors": []
+  }
+}

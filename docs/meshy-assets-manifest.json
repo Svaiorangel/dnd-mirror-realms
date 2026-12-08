@@ -1,0 +1,2345 @@
+{
+  "schemaVersion": "2.0.0",
+  "project": "dnd-mirror-realms",
+  "generatedAt": "2026-12-08T02:46:05.743Z",
+  "pipeline": {
+    "compression": "EXT_meshopt_compression",
+    "textureFormat": "image/webp (EXT_texture_webp)",
+    "validator": "@gltf-transform/cli validate (Khronos glTF-Validator)"
+  },
+  "summary": {
+    "totalExpectedAssets": 16,
+    "readyAssets": 16,
+    "pendingAssets": 0,
+    "validationPassed": 16,
+    "validationFailed": 0,
+    "totalBytes": 8837212,
+    "totalMB": 8.43,
+    "totalTriangles": 208063,
+    "totalBones": 179,
+    "totalClips": 48
+  },
+  "assets": {
+    "hero_battlemage": {
+      "key": "hero_battlemage",
+      "url": "/models/hero_battlemage.glb",
+      "tier": "A",
+      "category": "character",
+      "role": "hero",
+      "targetHeight": 1.55,
+      "rigged": true,
+      "rigType": "biped",
+      "pbrProfile": "meshy-n1",
+      "expectedClips": [
+        "Idle",
+        "CombatIdle",
+        "Walk",
+        "Run",
+        "Dash",
+        "LightAttack1",
+        "LightAttack2",
+        "LightAttack3",
+        "SpellCast",
+        "SpellCharged",
+        "Jump",
+        "HitReact",
+        "Death",
+        "Victory"
+      ],
+      "status": "ready",
+      "labelTr": "Savaş Büyücüsü",
+      "world": "both",
+      "optimizeTextureSize": 1024,
+      "missingClips": [],
+      "sourcePath": "raw_models/_merged/hero_battlemage.glb",
+      "optimizedPath": "public/models/hero_battlemage.glb",
+      "rawBytes": 5789320,
+      "optimizedBytes": 664144,
+      "reductionPct": 88.5,
+      "mergeReport": {
+        "outPath": "/home/antigravity/dnd-mirror-realms/raw_models/_merged/hero_battlemage.glb",
+        "clips": [
+          {
+            "name": "Idle",
+            "durationSec": 4,
+            "channels": 56,
+            "strippedXZ": false
+          },
+          {
+            "name": "CombatIdle",
+            "durationSec": 1.667,
+            "channels": 56,
+            "strippedXZ": false
+          },
+          {
+            "name": "Walk",
+            "durationSec": 1.033,
+            "channels": 56,
+            "strippedXZ": true
+          },
+          {
+            "name": "Run",
+            "durationSec": 0.633,
+            "channels": 56,
+            "strippedXZ": true
+          },
+          {
+            "name": "Dash",
+            "durationSec": 1.833,
+            "channels": 56,
+            "strippedXZ": true
+          },
+          {
+            "name": "LightAttack1",
+            "durationSec": 1.5,
+            "channels": 56,
+            "strippedXZ": false
+          },
+          {
+            "name": "LightAttack2",
+            "durationSec": 3.167,
+            "channels": 56,
+            "strippedXZ": false
+          },
+          {
+            "name": "LightAttack3",
+            "durationSec": 3.167,
+            "channels": 56,
+            "strippedXZ": false
+          },
+          {
+            "name": "SpellCast",
+            "durationSec": 2.267,
+            "channels": 56,
+            "strippedXZ": false
+          },
+          {
+            "name": "SpellCharged",
+            "durationSec": 2.667,
+            "channels": 56,
+            "strippedXZ": false
+          },
+          {
+            "name": "Jump",
+            "durationSec": 1.867,
+            "channels": 56,
+            "strippedXZ": true
+          },
+          {
+            "name": "HitReact",
+            "durationSec": 1.633,
+            "channels": 56,
+            "strippedXZ": true
+          },
+          {
+            "name": "Death",
+            "durationSec": 2.967,
+            "channels": 56,
+            "strippedXZ": false
+          },
+          {
+            "name": "Victory",
+            "durationSec": 9.333,
+            "channels": 56,
+            "strippedXZ": false
+          }
+        ],
+        "boneCount": 28,
+        "unmatchedBones": []
+      },
+      "telemetry": {
+        "bytes": 664144,
+        "sizeKB": 648.6,
+        "triangles": 18661,
+        "vertices": 13624,
+        "meshes": 1,
+        "materials": 1,
+        "skins": 1,
+        "boneCount": 28,
+        "sockets": {
+          "hips": "mixamorig:Hips",
+          "rightHand": "mixamorig:RightHand",
+          "head": "mixamorig:Head",
+          "spine": "mixamorig:Spine2"
+        },
+        "animationCount": 14,
+        "clipNames": [
+          "Idle",
+          "CombatIdle",
+          "Walk",
+          "Run",
+          "Dash",
+          "LightAttack1",
+          "LightAttack2",
+          "LightAttack3",
+          "SpellCast",
+          "SpellCharged",
+          "Jump",
+          "HitReact",
+          "Death",
+          "Victory"
+        ],
+        "clips": [
+          {
+            "name": "Idle",
+            "durationSec": 4,
+            "channels": 56
+          },
+          {
+            "name": "CombatIdle",
+            "durationSec": 1.667,
+            "channels": 56
+          },
+          {
+            "name": "Walk",
+            "durationSec": 1.033,
+            "channels": 56
+          },
+          {
+            "name": "Run",
+            "durationSec": 0.633,
+            "channels": 56
+          },
+          {
+            "name": "Dash",
+            "durationSec": 1.833,
+            "channels": 56
+          },
+          {
+            "name": "LightAttack1",
+            "durationSec": 1.5,
+            "channels": 56
+          },
+          {
+            "name": "LightAttack2",
+            "durationSec": 3.167,
+            "channels": 56
+          },
+          {
+            "name": "LightAttack3",
+            "durationSec": 3.167,
+            "channels": 56
+          },
+          {
+            "name": "SpellCast",
+            "durationSec": 2.267,
+            "channels": 56
+          },
+          {
+            "name": "SpellCharged",
+            "durationSec": 2.667,
+            "channels": 56
+          },
+          {
+            "name": "Jump",
+            "durationSec": 1.867,
+            "channels": 56
+          },
+          {
+            "name": "HitReact",
+            "durationSec": 1.633,
+            "channels": 56
+          },
+          {
+            "name": "Death",
+            "durationSec": 2.967,
+            "channels": 56
+          },
+          {
+            "name": "Victory",
+            "durationSec": 9.333,
+            "channels": 56
+          }
+        ],
+        "pbr": {
+          "hasBaseColorMap": true,
+          "hasNormalMap": false,
+          "hasMetallicRoughnessMap": false,
+          "hasEmissiveMap": false
+        },
+        "textures": [
+          {
+            "name": "Image_0",
+            "mimeType": "image/webp",
+            "width": 1024,
+            "height": 1024,
+            "bytes": 118396,
+            "slots": [
+              "baseColor"
+            ]
+          }
+        ],
+        "extensionsUsed": [
+          "EXT_meshopt_compression",
+          "EXT_texture_webp",
+          "KHR_mesh_quantization"
+        ],
+        "bounds": {
+          "min": [
+            -29335,
+            -32767,
+            -14893
+          ],
+          "max": [
+            29335,
+            32767,
+            14893
+          ],
+          "size": [
+            58670,
+            65534,
+            29786
+          ]
+        }
+      },
+      "validation": {
+        "passed": true,
+        "exitCode": 0,
+        "errors": 0,
+        "warnings": 1,
+        "infos": 2,
+        "issues": [
+          "NODE_SKINNED_MESH_NON_ROOT,Node with a skinned mesh is not root. Parent transforms will not affect a skinned mesh.,1,/nodes/28"
+        ]
+      }
+    },
+    "shadow_goblin": {
+      "key": "shadow_goblin",
+      "url": "/models/shadow_goblin.glb",
+      "tier": "A",
+      "category": "enemy",
+      "role": "enemy",
+      "targetHeight": 1.25,
+      "rigged": true,
+      "rigType": "biped",
+      "pbrProfile": "meshy-n1",
+      "expectedClips": [
+        "CombatIdle",
+        "Walk",
+        "Run",
+        "Attack1",
+        "AttackFlurry",
+        "HitReact",
+        "Knockback",
+        "Death"
+      ],
+      "status": "ready",
+      "labelTr": "Gölge Goblini",
+      "world": "mirror",
+      "optimizeTextureSize": 1024,
+      "missingClips": [],
+      "sourcePath": "raw_models/_merged/shadow_goblin.glb",
+      "optimizedPath": "public/models/shadow_goblin.glb",
+      "rawBytes": 4636872,
+      "optimizedBytes": 393940,
+      "reductionPct": 91.5,
+      "mergeReport": {
+        "outPath": "/home/antigravity/dnd-mirror-realms/raw_models/_merged/shadow_goblin.glb",
+        "clips": [
+          {
+            "name": "CombatIdle",
+            "durationSec": 1.667,
+            "channels": 56,
+            "strippedXZ": false
+          },
+          {
+            "name": "Walk",
+            "durationSec": 1.033,
+            "channels": 56,
+            "strippedXZ": true
+          },
+          {
+            "name": "Run",
+            "durationSec": 0.633,
+            "channels": 56,
+            "strippedXZ": true
+          },
+          {
+            "name": "Attack1",
+            "durationSec": 2.8,
+            "channels": 56,
+            "strippedXZ": false
+          },
+          {
+            "name": "AttackFlurry",
+            "durationSec": 2.833,
+            "channels": 56,
+            "strippedXZ": false
+          },
+          {
+            "name": "HitReact",
+            "durationSec": 1.633,
+            "channels": 56,
+            "strippedXZ": true
+          },
+          {
+            "name": "Knockback",
+            "durationSec": 1.5,
+            "channels": 56,
+            "strippedXZ": true
+          },
+          {
+            "name": "Death",
+            "durationSec": 2.967,
+            "channels": 56,
+            "strippedXZ": false
+          }
+        ],
+        "boneCount": 28,
+        "unmatchedBones": []
+      },
+      "telemetry": {
+        "bytes": 393940,
+        "sizeKB": 384.7,
+        "triangles": 12621,
+        "vertices": 9619,
+        "meshes": 1,
+        "materials": 1,
+        "skins": 1,
+        "boneCount": 28,
+        "sockets": {
+          "hips": "mixamorig:Hips",
+          "rightHand": "mixamorig:RightHand",
+          "head": "mixamorig:Head",
+          "spine": "mixamorig:Spine2"
+        },
+        "animationCount": 8,
+        "clipNames": [
+          "CombatIdle",
+          "Walk",
+          "Run",
+          "Attack1",
+          "AttackFlurry",
+          "HitReact",
+          "Knockback",
+          "Death"
+        ],
+        "clips": [
+          {
+            "name": "CombatIdle",
+            "durationSec": 1.667,
+            "channels": 56
+          },
+          {
+            "name": "Walk",
+            "durationSec": 1.033,
+            "channels": 56
+          },
+          {
+            "name": "Run",
+            "durationSec": 0.633,
+            "channels": 56
+          },
+          {
+            "name": "Attack1",
+            "durationSec": 2.8,
+            "channels": 56
+          },
+          {
+            "name": "AttackFlurry",
+            "durationSec": 2.833,
+            "channels": 56
+          },
+          {
+            "name": "HitReact",
+            "durationSec": 1.633,
+            "channels": 56
+          },
+          {
+            "name": "Knockback",
+            "durationSec": 1.5,
+            "channels": 56
+          },
+          {
+            "name": "Death",
+            "durationSec": 2.967,
+            "channels": 56
+          }
+        ],
+        "pbr": {
+          "hasBaseColorMap": true,
+          "hasNormalMap": false,
+          "hasMetallicRoughnessMap": false,
+          "hasEmissiveMap": false
+        },
+        "textures": [
+          {
+            "name": "Image_0",
+            "mimeType": "image/webp",
+            "width": 1024,
+            "height": 1024,
+            "bytes": 74530,
+            "slots": [
+              "baseColor"
+            ]
+          }
+        ],
+        "extensionsUsed": [
+          "EXT_meshopt_compression",
+          "EXT_texture_webp",
+          "KHR_mesh_quantization"
+        ],
+        "bounds": {
+          "min": [
+            -32767,
+            -22090,
+            -9749
+          ],
+          "max": [
+            32767,
+            22090,
+            9749
+          ],
+          "size": [
+            65534,
+            44180,
+            19498
+          ]
+        }
+      },
+      "validation": {
+        "passed": true,
+        "exitCode": 0,
+        "errors": 0,
+        "warnings": 1,
+        "infos": 2,
+        "issues": [
+          "NODE_SKINNED_MESH_NON_ROOT,Node with a skinned mesh is not root. Parent transforms will not affect a skinned mesh.,1,/nodes/28"
+        ]
+      }
+    },
+    "shadow_drake_hound": {
+      "key": "shadow_drake_hound",
+      "url": "/models/shadow_drake_hound.glb",
+      "tier": "A",
+      "category": "enemy",
+      "role": "enemy",
+      "targetHeight": 1.15,
+      "rigged": true,
+      "rigType": "quadruped",
+      "pbrProfile": "meshy-n1",
+      "expectedClips": [
+        "Idle",
+        "Walk",
+        "Run",
+        "Pounce",
+        "TailWhip",
+        "Roar",
+        "HitReact",
+        "Death"
+      ],
+      "status": "ready",
+      "labelTr": "Gölge Ejder-Tazısı",
+      "world": "mirror",
+      "optimizeTextureSize": 1024,
+      "missingClips": [],
+      "sourcePath": "raw_models/_merged/shadow_drake_hound.glb",
+      "optimizedPath": "public/models/shadow_drake_hound.glb",
+      "rawBytes": 6909348,
+      "optimizedBytes": 707332,
+      "reductionPct": 89.8,
+      "mergeReport": {
+        "outPath": "/home/antigravity/dnd-mirror-realms/raw_models/_merged/shadow_drake_hound.glb",
+        "clips": [
+          {
+            "name": "Idle",
+            "durationSec": 2,
+            "channels": 201,
+            "strippedXZ": false
+          },
+          {
+            "name": "Walk",
+            "durationSec": 0.667,
+            "channels": 201,
+            "strippedXZ": true
+          },
+          {
+            "name": "Run",
+            "durationSec": 0.533,
+            "channels": 201,
+            "strippedXZ": true
+          },
+          {
+            "name": "Pounce",
+            "durationSec": 3.333,
+            "channels": 201,
+            "strippedXZ": true
+          },
+          {
+            "name": "TailWhip",
+            "durationSec": 3.5,
+            "channels": 201,
+            "strippedXZ": false
+          },
+          {
+            "name": "Roar",
+            "durationSec": 0.667,
+            "channels": 201,
+            "strippedXZ": false
+          },
+          {
+            "name": "HitReact",
+            "durationSec": 2,
+            "channels": 201,
+            "strippedXZ": true
+          },
+          {
+            "name": "Death",
+            "durationSec": 1.833,
+            "channels": 201,
+            "strippedXZ": false
+          }
+        ],
+        "boneCount": 67,
+        "unmatchedBones": []
+      },
+      "telemetry": {
+        "bytes": 707332,
+        "sizeKB": 690.8,
+        "triangles": 14658,
+        "vertices": 11155,
+        "meshes": 1,
+        "materials": 1,
+        "skins": 1,
+        "boneCount": 67,
+        "sockets": {
+          "hips": "hips",
+          "rightHand": null,
+          "head": "head",
+          "spine": "spine2"
+        },
+        "animationCount": 8,
+        "clipNames": [
+          "Idle",
+          "Walk",
+          "Run",
+          "Pounce",
+          "TailWhip",
+          "Roar",
+          "HitReact",
+          "Death"
+        ],
+        "clips": [
+          {
+            "name": "Idle",
+            "durationSec": 2,
+            "channels": 201
+          },
+          {
+            "name": "Walk",
+            "durationSec": 0.667,
+            "channels": 201
+          },
+          {
+            "name": "Run",
+            "durationSec": 0.533,
+            "channels": 201
+          },
+          {
+            "name": "Pounce",
+            "durationSec": 3.333,
+            "channels": 201
+          },
+          {
+            "name": "TailWhip",
+            "durationSec": 3.5,
+            "channels": 201
+          },
+          {
+            "name": "Roar",
+            "durationSec": 0.667,
+            "channels": 201
+          },
+          {
+            "name": "HitReact",
+            "durationSec": 2,
+            "channels": 201
+          },
+          {
+            "name": "Death",
+            "durationSec": 1.833,
+            "channels": 201
+          }
+        ],
+        "pbr": {
+          "hasBaseColorMap": true,
+          "hasNormalMap": false,
+          "hasMetallicRoughnessMap": false,
+          "hasEmissiveMap": false
+        },
+        "textures": [
+          {
+            "name": "texture_0",
+            "mimeType": "image/webp",
+            "width": 1024,
+            "height": 1024,
+            "bytes": 100076,
+            "slots": [
+              "baseColor"
+            ]
+          }
+        ],
+        "extensionsUsed": [
+          "EXT_meshopt_compression",
+          "EXT_texture_webp",
+          "KHR_mesh_quantization"
+        ],
+        "bounds": {
+          "min": [
+            -6292,
+            -13001,
+            -32767
+          ],
+          "max": [
+            6292,
+            13001,
+            32767
+          ],
+          "size": [
+            12584,
+            26002,
+            65534
+          ]
+        }
+      },
+      "validation": {
+        "passed": true,
+        "exitCode": 0,
+        "errors": 0,
+        "warnings": 0,
+        "infos": 1,
+        "issues": []
+      }
+    },
+    "mirror_boss_knight": {
+      "key": "mirror_boss_knight",
+      "url": "/models/mirror_boss_knight.glb",
+      "tier": "A",
+      "category": "boss",
+      "role": "boss",
+      "targetHeight": 2.55,
+      "rigged": true,
+      "rigType": "biped",
+      "pbrProfile": "meshy-7-pbr",
+      "expectedClips": [
+        "CombatIdle",
+        "Walk",
+        "Run",
+        "Cleave",
+        "GroundSlam",
+        "LeapSlam",
+        "WhirlwindSpin",
+        "SummonCast",
+        "Phase2Roar",
+        "ShieldBreakStagger",
+        "Death"
+      ],
+      "status": "ready",
+      "labelTr": "Malakor, Ayna Muhafızı",
+      "world": "mirror",
+      "optimizeTextureSize": 2048,
+      "missingClips": [],
+      "sourcePath": "raw_models/_merged/mirror_boss_knight.glb",
+      "optimizedPath": "public/models/mirror_boss_knight.glb",
+      "rawBytes": 28409064,
+      "optimizedBytes": 1329072,
+      "reductionPct": 95.3,
+      "mergeReport": {
+        "outPath": "/home/antigravity/dnd-mirror-realms/raw_models/_merged/mirror_boss_knight.glb",
+        "clips": [
+          {
+            "name": "CombatIdle",
+            "durationSec": 1.667,
+            "channels": 56,
+            "strippedXZ": false
+          },
+          {
+            "name": "Walk",
+            "durationSec": 1.033,
+            "channels": 56,
+            "strippedXZ": true
+          },
+          {
+            "name": "Run",
+            "durationSec": 0.633,
+            "channels": 56,
+            "strippedXZ": true
+          },
+          {
+            "name": "Cleave",
+            "durationSec": 2.2,
+            "channels": 56,
+            "strippedXZ": false
+          },
+          {
+            "name": "GroundSlam",
+            "durationSec": 3,
+            "channels": 56,
+            "strippedXZ": false
+          },
+          {
+            "name": "LeapSlam",
+            "durationSec": 2.733,
+            "channels": 56,
+            "strippedXZ": true
+          },
+          {
+            "name": "WhirlwindSpin",
+            "durationSec": 2.5,
+            "channels": 56,
+            "strippedXZ": true
+          },
+          {
+            "name": "SummonCast",
+            "durationSec": 2.667,
+            "channels": 56,
+            "strippedXZ": false
+          },
+          {
+            "name": "Phase2Roar",
+            "durationSec": 4.833,
+            "channels": 56,
+            "strippedXZ": false
+          },
+          {
+            "name": "ShieldBreakStagger",
+            "durationSec": 1.2,
+            "channels": 56,
+            "strippedXZ": false
+          },
+          {
+            "name": "Death",
+            "durationSec": 3.5,
+            "channels": 56,
+            "strippedXZ": false
+          }
+        ],
+        "boneCount": 28,
+        "unmatchedBones": []
+      },
+      "telemetry": {
+        "bytes": 1329072,
+        "sizeKB": 1297.9,
+        "triangles": 22787,
+        "vertices": 17610,
+        "meshes": 1,
+        "materials": 1,
+        "skins": 1,
+        "boneCount": 28,
+        "sockets": {
+          "hips": "mixamorig:Hips",
+          "rightHand": "mixamorig:RightHand",
+          "head": "mixamorig:Head",
+          "spine": "mixamorig:Spine2"
+        },
+        "animationCount": 11,
+        "clipNames": [
+          "CombatIdle",
+          "Walk",
+          "Run",
+          "Cleave",
+          "GroundSlam",
+          "LeapSlam",
+          "WhirlwindSpin",
+          "SummonCast",
+          "Phase2Roar",
+          "ShieldBreakStagger",
+          "Death"
+        ],
+        "clips": [
+          {
+            "name": "CombatIdle",
+            "durationSec": 1.667,
+            "channels": 56
+          },
+          {
+            "name": "Walk",
+            "durationSec": 1.033,
+            "channels": 56
+          },
+          {
+            "name": "Run",
+            "durationSec": 0.633,
+            "channels": 56
+          },
+          {
+            "name": "Cleave",
+            "durationSec": 2.2,
+            "channels": 56
+          },
+          {
+            "name": "GroundSlam",
+            "durationSec": 3,
+            "channels": 56
+          },
+          {
+            "name": "LeapSlam",
+            "durationSec": 2.733,
+            "channels": 56
+          },
+          {
+            "name": "WhirlwindSpin",
+            "durationSec": 2.5,
+            "channels": 56
+          },
+          {
+            "name": "SummonCast",
+            "durationSec": 2.667,
+            "channels": 56
+          },
+          {
+            "name": "Phase2Roar",
+            "durationSec": 4.833,
+            "channels": 56
+          },
+          {
+            "name": "ShieldBreakStagger",
+            "durationSec": 1.2,
+            "channels": 56
+          },
+          {
+            "name": "Death",
+            "durationSec": 3.5,
+            "channels": 56
+          }
+        ],
+        "pbr": {
+          "hasBaseColorMap": true,
+          "hasNormalMap": true,
+          "hasMetallicRoughnessMap": true,
+          "hasEmissiveMap": false
+        },
+        "textures": [
+          {
+            "name": "Image_2",
+            "mimeType": "image/webp",
+            "width": 2048,
+            "height": 2048,
+            "bytes": 135818,
+            "slots": [
+              "normal"
+            ]
+          },
+          {
+            "name": "Image_0",
+            "mimeType": "image/webp",
+            "width": 2048,
+            "height": 2048,
+            "bytes": 412290,
+            "slots": [
+              "baseColor"
+            ]
+          },
+          {
+            "name": "Image_1",
+            "mimeType": "image/webp",
+            "width": 2048,
+            "height": 2048,
+            "bytes": 248246,
+            "slots": [
+              "metallicRoughness"
+            ]
+          }
+        ],
+        "extensionsUsed": [
+          "EXT_meshopt_compression",
+          "EXT_texture_webp",
+          "KHR_mesh_quantization"
+        ],
+        "bounds": {
+          "min": [
+            -32767,
+            -29211,
+            -7580
+          ],
+          "max": [
+            32767,
+            29211,
+            7580
+          ],
+          "size": [
+            65534,
+            58422,
+            15160
+          ]
+        }
+      },
+      "validation": {
+        "passed": true,
+        "exitCode": 0,
+        "errors": 0,
+        "warnings": 1,
+        "infos": 1,
+        "issues": [
+          "NODE_SKINNED_MESH_NON_ROOT,Node with a skinned mesh is not root. Parent transforms will not affect a skinned mesh.,1,/nodes/28"
+        ]
+      }
+    },
+    "sanctuary_sage": {
+      "key": "sanctuary_sage",
+      "url": "/models/sanctuary_sage.glb",
+      "tier": "A",
+      "category": "npc",
+      "role": "npc",
+      "targetHeight": 1.35,
+      "rigged": true,
+      "rigType": "biped",
+      "pbrProfile": "meshy-n1",
+      "expectedClips": [
+        "Idle",
+        "Walk",
+        "Run",
+        "Wave",
+        "Talk",
+        "Encourage",
+        "VictoryCheer"
+      ],
+      "status": "ready",
+      "labelTr": "Bilge Büyücü Alaric",
+      "world": "light",
+      "optimizeTextureSize": 1024,
+      "missingClips": [],
+      "sourcePath": "raw_models/_merged/sanctuary_sage.glb",
+      "optimizedPath": "public/models/sanctuary_sage.glb",
+      "rawBytes": 5050632,
+      "optimizedBytes": 533216,
+      "reductionPct": 89.4,
+      "mergeReport": {
+        "outPath": "/home/antigravity/dnd-mirror-realms/raw_models/_merged/sanctuary_sage.glb",
+        "clips": [
+          {
+            "name": "Idle",
+            "durationSec": 4,
+            "channels": 56,
+            "strippedXZ": false
+          },
+          {
+            "name": "Walk",
+            "durationSec": 1.033,
+            "channels": 56,
+            "strippedXZ": true
+          },
+          {
+            "name": "Run",
+            "durationSec": 0.633,
+            "channels": 56,
+            "strippedXZ": true
+          },
+          {
+            "name": "Wave",
+            "durationSec": 5.333,
+            "channels": 56,
+            "strippedXZ": false
+          },
+          {
+            "name": "Talk",
+            "durationSec": 3.967,
+            "channels": 56,
+            "strippedXZ": false
+          },
+          {
+            "name": "Encourage",
+            "durationSec": 9,
+            "channels": 56,
+            "strippedXZ": false
+          },
+          {
+            "name": "VictoryCheer",
+            "durationSec": 1.867,
+            "channels": 56,
+            "strippedXZ": false
+          }
+        ],
+        "boneCount": 28,
+        "unmatchedBones": []
+      },
+      "telemetry": {
+        "bytes": 533216,
+        "sizeKB": 520.7,
+        "triangles": 15799,
+        "vertices": 11393,
+        "meshes": 1,
+        "materials": 1,
+        "skins": 1,
+        "boneCount": 28,
+        "sockets": {
+          "hips": "mixamorig:Hips",
+          "rightHand": "mixamorig:RightHand",
+          "head": "mixamorig:Head",
+          "spine": "mixamorig:Spine2"
+        },
+        "animationCount": 7,
+        "clipNames": [
+          "Idle",
+          "Walk",
+          "Run",
+          "Wave",
+          "Talk",
+          "Encourage",
+          "VictoryCheer"
+        ],
+        "clips": [
+          {
+            "name": "Idle",
+            "durationSec": 4,
+            "channels": 56
+          },
+          {
+            "name": "Walk",
+            "durationSec": 1.033,
+            "channels": 56
+          },
+          {
+            "name": "Run",
+            "durationSec": 0.633,
+            "channels": 56
+          },
+          {
+            "name": "Wave",
+            "durationSec": 5.333,
+            "channels": 56
+          },
+          {
+            "name": "Talk",
+            "durationSec": 3.967,
+            "channels": 56
+          },
+          {
+            "name": "Encourage",
+            "durationSec": 9,
+            "channels": 56
+          },
+          {
+            "name": "VictoryCheer",
+            "durationSec": 1.867,
+            "channels": 56
+          }
+        ],
+        "pbr": {
+          "hasBaseColorMap": true,
+          "hasNormalMap": false,
+          "hasMetallicRoughnessMap": false,
+          "hasEmissiveMap": false
+        },
+        "textures": [
+          {
+            "name": "Image_0",
+            "mimeType": "image/webp",
+            "width": 1024,
+            "height": 1024,
+            "bytes": 149778,
+            "slots": [
+              "baseColor"
+            ]
+          }
+        ],
+        "extensionsUsed": [
+          "EXT_meshopt_compression",
+          "EXT_texture_webp",
+          "KHR_mesh_quantization"
+        ],
+        "bounds": {
+          "min": [
+            -32767,
+            -25119,
+            -10125
+          ],
+          "max": [
+            32767,
+            25119,
+            10125
+          ],
+          "size": [
+            65534,
+            50238,
+            20250
+          ]
+        }
+      },
+      "validation": {
+        "passed": true,
+        "exitCode": 0,
+        "errors": 0,
+        "warnings": 1,
+        "infos": 2,
+        "issues": [
+          "NODE_SKINNED_MESH_NON_ROOT,Node with a skinned mesh is not root. Parent transforms will not affect a skinned mesh.,1,/nodes/28"
+        ]
+      }
+    },
+    "mirror_rift_arch": {
+      "key": "mirror_rift_arch",
+      "url": "/models/mirror_rift_arch.glb",
+      "tier": "B",
+      "category": "landmark",
+      "role": "prop",
+      "targetHeight": 4.6,
+      "rigged": false,
+      "rigType": null,
+      "pbrProfile": "meshy-7-pbr",
+      "expectedClips": [],
+      "status": "ready",
+      "meshyTaskId": "01a25378-25a0-765b-8ecb-8798aea536f3",
+      "pipeline": "meshy-7.1 + meshy-7 4K PBR",
+      "labelTr": "Ayna Yarığı Kemeri",
+      "world": "both",
+      "optimizeTextureSize": 2048,
+      "missingClips": [],
+      "sourcePath": "raw_models/mirror_rift_arch.glb",
+      "optimizedPath": "public/models/mirror_rift_arch.glb",
+      "rawBytes": 27145980,
+      "optimizedBytes": 951200,
+      "reductionPct": 96.5,
+      "mergeReport": null,
+      "telemetry": {
+        "bytes": 951200,
+        "sizeKB": 928.9,
+        "triangles": 25000,
+        "vertices": 20451,
+        "meshes": 1,
+        "materials": 1,
+        "skins": 0,
+        "boneCount": 0,
+        "sockets": {
+          "hips": null,
+          "rightHand": null,
+          "head": null,
+          "spine": null
+        },
+        "animationCount": 0,
+        "clipNames": [],
+        "clips": [],
+        "pbr": {
+          "hasBaseColorMap": true,
+          "hasNormalMap": true,
+          "hasMetallicRoughnessMap": true,
+          "hasEmissiveMap": false
+        },
+        "textures": [
+          {
+            "name": "texture_0",
+            "mimeType": "image/webp",
+            "width": 2048,
+            "height": 2048,
+            "bytes": 432100,
+            "slots": [
+              "baseColor"
+            ]
+          },
+          {
+            "name": "texture_1",
+            "mimeType": "image/webp",
+            "width": 2048,
+            "height": 2048,
+            "bytes": 149606,
+            "slots": [
+              "metallicRoughness"
+            ]
+          },
+          {
+            "name": "texture_2",
+            "mimeType": "image/webp",
+            "width": 2048,
+            "height": 2048,
+            "bytes": 144770,
+            "slots": [
+              "normal"
+            ]
+          }
+        ],
+        "extensionsUsed": [
+          "EXT_meshopt_compression",
+          "EXT_texture_webp",
+          "KHR_mesh_quantization"
+        ],
+        "bounds": {
+          "min": [
+            -31943,
+            -32767,
+            -16774
+          ],
+          "max": [
+            31943,
+            32767,
+            16774
+          ],
+          "size": [
+            63886,
+            65534,
+            33548
+          ]
+        }
+      },
+      "validation": {
+        "passed": true,
+        "exitCode": 0,
+        "errors": 0,
+        "warnings": 1,
+        "infos": 1,
+        "issues": [
+          "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE,Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations.,1,/meshes/0/primitives/0/material"
+        ]
+      }
+    },
+    "arcane_runed_chest": {
+      "key": "arcane_runed_chest",
+      "url": "/models/arcane_runed_chest.glb",
+      "tier": "B",
+      "category": "interactive",
+      "role": "relic",
+      "targetHeight": 1.2,
+      "rigged": false,
+      "rigType": null,
+      "pbrProfile": "meshy-7-pbr",
+      "expectedClips": [],
+      "status": "ready",
+      "meshyTaskId": "01a25378-2844-7153-a4b4-a9705153e9be",
+      "pipeline": "meshy-7.1 + meshy-7 4K PBR",
+      "labelTr": "Büyülü Rün Sandığı",
+      "world": "both",
+      "optimizeTextureSize": 2048,
+      "missingClips": [],
+      "sourcePath": "raw_models/arcane_runed_chest.glb",
+      "optimizedPath": "public/models/arcane_runed_chest.glb",
+      "rawBytes": 24501824,
+      "optimizedBytes": 972796,
+      "reductionPct": 96,
+      "mergeReport": null,
+      "telemetry": {
+        "bytes": 972796,
+        "sizeKB": 950,
+        "triangles": 20000,
+        "vertices": 21366,
+        "meshes": 1,
+        "materials": 1,
+        "skins": 0,
+        "boneCount": 0,
+        "sockets": {
+          "hips": null,
+          "rightHand": null,
+          "head": null,
+          "spine": null
+        },
+        "animationCount": 0,
+        "clipNames": [],
+        "clips": [],
+        "pbr": {
+          "hasBaseColorMap": true,
+          "hasNormalMap": true,
+          "hasMetallicRoughnessMap": true,
+          "hasEmissiveMap": false
+        },
+        "textures": [
+          {
+            "name": "texture_0",
+            "mimeType": "image/webp",
+            "width": 2048,
+            "height": 2048,
+            "bytes": 396434,
+            "slots": [
+              "baseColor"
+            ]
+          },
+          {
+            "name": "texture_1",
+            "mimeType": "image/webp",
+            "width": 2048,
+            "height": 2048,
+            "bytes": 204980,
+            "slots": [
+              "metallicRoughness"
+            ]
+          },
+          {
+            "name": "texture_2",
+            "mimeType": "image/webp",
+            "width": 2048,
+            "height": 2048,
+            "bytes": 134372,
+            "slots": [
+              "normal"
+            ]
+          }
+        ],
+        "extensionsUsed": [
+          "EXT_meshopt_compression",
+          "EXT_texture_webp",
+          "KHR_mesh_quantization"
+        ],
+        "bounds": {
+          "min": [
+            -32767,
+            -27543,
+            -26507
+          ],
+          "max": [
+            32767,
+            27543,
+            26507
+          ],
+          "size": [
+            65534,
+            55086,
+            53014
+          ]
+        }
+      },
+      "validation": {
+        "passed": true,
+        "exitCode": 0,
+        "errors": 0,
+        "warnings": 1,
+        "infos": 1,
+        "issues": [
+          "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE,Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations.,1,/meshes/0/primitives/0/material"
+        ]
+      }
+    },
+    "dragon_egg_relic": {
+      "key": "dragon_egg_relic",
+      "url": "/models/dragon_egg_relic.glb",
+      "tier": "B",
+      "category": "reward",
+      "role": "relic",
+      "targetHeight": 0.78,
+      "rigged": false,
+      "rigType": null,
+      "pbrProfile": "meshy-7-pbr",
+      "expectedClips": [],
+      "status": "ready",
+      "meshyTaskId": "01a25378-efab-746c-8610-c9a43ab3f7f9",
+      "pipeline": "meshy-7.1 + meshy-7 4K PBR",
+      "labelTr": "Ejderha Yumurtası Yadigârı",
+      "world": "both",
+      "optimizeTextureSize": 2048,
+      "missingClips": [],
+      "sourcePath": "raw_models/dragon_egg_relic.glb",
+      "optimizedPath": "public/models/dragon_egg_relic.glb",
+      "rawBytes": 26914324,
+      "optimizedBytes": 1057092,
+      "reductionPct": 96.1,
+      "mergeReport": null,
+      "telemetry": {
+        "bytes": 1057092,
+        "sizeKB": 1032.3,
+        "triangles": 18000,
+        "vertices": 15380,
+        "meshes": 1,
+        "materials": 1,
+        "skins": 0,
+        "boneCount": 0,
+        "sockets": {
+          "hips": null,
+          "rightHand": null,
+          "head": null,
+          "spine": null
+        },
+        "animationCount": 0,
+        "clipNames": [],
+        "clips": [],
+        "pbr": {
+          "hasBaseColorMap": true,
+          "hasNormalMap": true,
+          "hasMetallicRoughnessMap": true,
+          "hasEmissiveMap": false
+        },
+        "textures": [
+          {
+            "name": "texture_0",
+            "mimeType": "image/webp",
+            "width": 2048,
+            "height": 2048,
+            "bytes": 486204,
+            "slots": [
+              "baseColor"
+            ]
+          },
+          {
+            "name": "texture_1",
+            "mimeType": "image/webp",
+            "width": 2048,
+            "height": 2048,
+            "bytes": 253948,
+            "slots": [
+              "metallicRoughness"
+            ]
+          },
+          {
+            "name": "texture_2",
+            "mimeType": "image/webp",
+            "width": 2048,
+            "height": 2048,
+            "bytes": 140560,
+            "slots": [
+              "normal"
+            ]
+          }
+        ],
+        "extensionsUsed": [
+          "EXT_meshopt_compression",
+          "EXT_texture_webp",
+          "KHR_mesh_quantization"
+        ],
+        "bounds": {
+          "min": [
+            -25391,
+            -32767,
+            -25651
+          ],
+          "max": [
+            25391,
+            32767,
+            25651
+          ],
+          "size": [
+            50782,
+            65534,
+            51302
+          ]
+        }
+      },
+      "validation": {
+        "passed": true,
+        "exitCode": 0,
+        "errors": 0,
+        "warnings": 1,
+        "infos": 1,
+        "issues": [
+          "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE,Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations.,1,/meshes/0/primitives/0/material"
+        ]
+      }
+    },
+    "sanctuary_fountain": {
+      "key": "sanctuary_fountain",
+      "url": "/models/sanctuary_fountain.glb",
+      "tier": "B",
+      "category": "landmark",
+      "role": "prop",
+      "targetHeight": 2.9,
+      "rigged": false,
+      "rigType": null,
+      "pbrProfile": "meshy-7-pbr",
+      "expectedClips": [],
+      "status": "ready",
+      "meshyTaskId": "01a25378-f0b5-7141-9d8d-aefc2b3a9900",
+      "pipeline": "meshy-7.1 + meshy-7 4K PBR",
+      "labelTr": "Işık Mabedi Çeşmesi",
+      "world": "light",
+      "optimizeTextureSize": 2048,
+      "missingClips": [],
+      "sourcePath": "raw_models/sanctuary_fountain.glb",
+      "optimizedPath": "public/models/sanctuary_fountain.glb",
+      "rawBytes": 24211404,
+      "optimizedBytes": 739520,
+      "reductionPct": 96.9,
+      "mergeReport": null,
+      "telemetry": {
+        "bytes": 739520,
+        "sizeKB": 722.2,
+        "triangles": 22000,
+        "vertices": 18118,
+        "meshes": 1,
+        "materials": 1,
+        "skins": 0,
+        "boneCount": 0,
+        "sockets": {
+          "hips": null,
+          "rightHand": null,
+          "head": null,
+          "spine": null
+        },
+        "animationCount": 0,
+        "clipNames": [],
+        "clips": [],
+        "pbr": {
+          "hasBaseColorMap": true,
+          "hasNormalMap": true,
+          "hasMetallicRoughnessMap": true,
+          "hasEmissiveMap": false
+        },
+        "textures": [
+          {
+            "name": "texture_0",
+            "mimeType": "image/webp",
+            "width": 2048,
+            "height": 2048,
+            "bytes": 286740,
+            "slots": [
+              "baseColor"
+            ]
+          },
+          {
+            "name": "texture_1",
+            "mimeType": "image/webp",
+            "width": 2048,
+            "height": 2048,
+            "bytes": 145344,
+            "slots": [
+              "metallicRoughness"
+            ]
+          },
+          {
+            "name": "texture_2",
+            "mimeType": "image/webp",
+            "width": 2048,
+            "height": 2048,
+            "bytes": 108816,
+            "slots": [
+              "normal"
+            ]
+          }
+        ],
+        "extensionsUsed": [
+          "EXT_meshopt_compression",
+          "EXT_texture_webp",
+          "KHR_mesh_quantization"
+        ],
+        "bounds": {
+          "min": [
+            -32431,
+            -16341,
+            -32767
+          ],
+          "max": [
+            32431,
+            16341,
+            32767
+          ],
+          "size": [
+            64862,
+            32682,
+            65534
+          ]
+        }
+      },
+      "validation": {
+        "passed": true,
+        "exitCode": 0,
+        "errors": 0,
+        "warnings": 1,
+        "infos": 1,
+        "issues": [
+          "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE,Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations.,1,/meshes/0/primitives/0/material"
+        ]
+      }
+    },
+    "hero_arcane_staff": {
+      "key": "hero_arcane_staff",
+      "url": "/models/hero_arcane_staff.glb",
+      "tier": "C",
+      "category": "weapon",
+      "role": "relic",
+      "targetHeight": 1.55,
+      "rigged": false,
+      "rigType": null,
+      "pbrProfile": "meshy-7-pbr",
+      "expectedClips": [],
+      "status": "ready",
+      "labelTr": "Yıldız Kristalli Savaş Asası",
+      "world": "both",
+      "optimizeTextureSize": 1024,
+      "missingClips": [],
+      "sourcePath": "raw_models/hero_arcane_staff.glb",
+      "optimizedPath": "public/models/hero_arcane_staff.glb",
+      "rawBytes": 28871936,
+      "optimizedBytes": 259232,
+      "reductionPct": 99.1,
+      "mergeReport": null,
+      "telemetry": {
+        "bytes": 259232,
+        "sizeKB": 253.2,
+        "triangles": 6259,
+        "vertices": 4853,
+        "meshes": 1,
+        "materials": 1,
+        "skins": 0,
+        "boneCount": 0,
+        "sockets": {
+          "hips": null,
+          "rightHand": null,
+          "head": null,
+          "spine": null
+        },
+        "animationCount": 0,
+        "clipNames": [],
+        "clips": [],
+        "pbr": {
+          "hasBaseColorMap": true,
+          "hasNormalMap": true,
+          "hasMetallicRoughnessMap": true,
+          "hasEmissiveMap": false
+        },
+        "textures": [
+          {
+            "name": "texture_0",
+            "mimeType": "image/webp",
+            "width": 1024,
+            "height": 1024,
+            "bytes": 124558,
+            "slots": [
+              "baseColor"
+            ]
+          },
+          {
+            "name": "texture_1",
+            "mimeType": "image/webp",
+            "width": 1024,
+            "height": 1024,
+            "bytes": 61168,
+            "slots": [
+              "metallicRoughness"
+            ]
+          },
+          {
+            "name": "texture_2",
+            "mimeType": "image/webp",
+            "width": 1024,
+            "height": 1024,
+            "bytes": 16054,
+            "slots": [
+              "normal"
+            ]
+          }
+        ],
+        "extensionsUsed": [
+          "EXT_meshopt_compression",
+          "EXT_texture_webp",
+          "KHR_mesh_quantization"
+        ],
+        "bounds": {
+          "min": [
+            -8188,
+            -32767,
+            -4120
+          ],
+          "max": [
+            8188,
+            32767,
+            4120
+          ],
+          "size": [
+            16376,
+            65534,
+            8240
+          ]
+        }
+      },
+      "validation": {
+        "passed": true,
+        "exitCode": 0,
+        "errors": 0,
+        "warnings": 1,
+        "infos": 1,
+        "issues": [
+          "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE,Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations.,1,/meshes/0/primitives/0/material"
+        ]
+      }
+    },
+    "boss_shadow_greatsword": {
+      "key": "boss_shadow_greatsword",
+      "url": "/models/boss_shadow_greatsword.glb",
+      "tier": "C",
+      "category": "weapon",
+      "role": "boss",
+      "targetHeight": 2.1,
+      "rigged": false,
+      "rigType": null,
+      "pbrProfile": "meshy-7-pbr",
+      "expectedClips": [],
+      "status": "ready",
+      "labelTr": "Obsidyen Gölge Büyük Kılıcı",
+      "world": "mirror",
+      "optimizeTextureSize": 1024,
+      "missingClips": [],
+      "sourcePath": "raw_models/boss_shadow_greatsword.glb",
+      "optimizedPath": "public/models/boss_shadow_greatsword.glb",
+      "rawBytes": 24284804,
+      "optimizedBytes": 237544,
+      "reductionPct": 99,
+      "mergeReport": null,
+      "telemetry": {
+        "bytes": 237544,
+        "sizeKB": 232,
+        "triangles": 5304,
+        "vertices": 4543,
+        "meshes": 1,
+        "materials": 1,
+        "skins": 0,
+        "boneCount": 0,
+        "sockets": {
+          "hips": null,
+          "rightHand": null,
+          "head": null,
+          "spine": null
+        },
+        "animationCount": 0,
+        "clipNames": [],
+        "clips": [],
+        "pbr": {
+          "hasBaseColorMap": true,
+          "hasNormalMap": true,
+          "hasMetallicRoughnessMap": true,
+          "hasEmissiveMap": false
+        },
+        "textures": [
+          {
+            "name": "texture_0",
+            "mimeType": "image/webp",
+            "width": 1024,
+            "height": 1024,
+            "bytes": 115032,
+            "slots": [
+              "baseColor"
+            ]
+          },
+          {
+            "name": "texture_1",
+            "mimeType": "image/webp",
+            "width": 1024,
+            "height": 1024,
+            "bytes": 54776,
+            "slots": [
+              "metallicRoughness"
+            ]
+          },
+          {
+            "name": "texture_2",
+            "mimeType": "image/webp",
+            "width": 1024,
+            "height": 1024,
+            "bytes": 14862,
+            "slots": [
+              "normal"
+            ]
+          }
+        ],
+        "extensionsUsed": [
+          "EXT_meshopt_compression",
+          "EXT_texture_webp",
+          "KHR_mesh_quantization"
+        ],
+        "bounds": {
+          "min": [
+            -9441,
+            -32767,
+            -3484
+          ],
+          "max": [
+            9441,
+            32767,
+            3484
+          ],
+          "size": [
+            18882,
+            65534,
+            6968
+          ]
+        }
+      },
+      "validation": {
+        "passed": true,
+        "exitCode": 0,
+        "errors": 0,
+        "warnings": 1,
+        "infos": 1,
+        "issues": [
+          "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE,Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations.,1,/meshes/0/primitives/0/material"
+        ]
+      }
+    },
+    "sunlit_storybook_tree": {
+      "key": "sunlit_storybook_tree",
+      "url": "/models/sunlit_storybook_tree.glb",
+      "tier": "C",
+      "category": "environment",
+      "role": "prop",
+      "targetHeight": 5.2,
+      "rigged": false,
+      "rigType": null,
+      "pbrProfile": "meshy-n1",
+      "expectedClips": [],
+      "status": "ready",
+      "labelTr": "Masal Meşesi",
+      "world": "light",
+      "optimizeTextureSize": 1024,
+      "missingClips": [],
+      "sourcePath": "raw_models/sunlit_storybook_tree.glb",
+      "optimizedPath": "public/models/sunlit_storybook_tree.glb",
+      "rawBytes": 3339500,
+      "optimizedBytes": 183192,
+      "reductionPct": 94.5,
+      "mergeReport": null,
+      "telemetry": {
+        "bytes": 183192,
+        "sizeKB": 178.9,
+        "triangles": 5433,
+        "vertices": 4438,
+        "meshes": 1,
+        "materials": 1,
+        "skins": 0,
+        "boneCount": 0,
+        "sockets": {
+          "hips": null,
+          "rightHand": null,
+          "head": null,
+          "spine": null
+        },
+        "animationCount": 0,
+        "clipNames": [],
+        "clips": [],
+        "pbr": {
+          "hasBaseColorMap": true,
+          "hasNormalMap": false,
+          "hasMetallicRoughnessMap": false,
+          "hasEmissiveMap": false
+        },
+        "textures": [
+          {
+            "name": "texture_0",
+            "mimeType": "image/webp",
+            "width": 1024,
+            "height": 1024,
+            "bytes": 109958,
+            "slots": [
+              "baseColor"
+            ]
+          }
+        ],
+        "extensionsUsed": [
+          "EXT_meshopt_compression",
+          "EXT_texture_webp",
+          "KHR_mesh_quantization"
+        ],
+        "bounds": {
+          "min": [
+            -29391,
+            -32767,
+            -28595
+          ],
+          "max": [
+            29391,
+            32767,
+            28595
+          ],
+          "size": [
+            58782,
+            65534,
+            57190
+          ]
+        }
+      },
+      "validation": {
+        "passed": true,
+        "exitCode": 0,
+        "errors": 0,
+        "warnings": 0,
+        "infos": 1,
+        "issues": []
+      }
+    },
+    "tavern_stall_prop": {
+      "key": "tavern_stall_prop",
+      "url": "/models/tavern_stall_prop.glb",
+      "tier": "C",
+      "category": "environment",
+      "role": "prop",
+      "targetHeight": 2.5,
+      "rigged": false,
+      "rigType": null,
+      "pbrProfile": "meshy-n1",
+      "expectedClips": [],
+      "status": "ready",
+      "labelTr": "Simyacı Lonca Tezgâhı",
+      "world": "light",
+      "optimizeTextureSize": 1024,
+      "missingClips": [],
+      "sourcePath": "raw_models/tavern_stall_prop.glb",
+      "optimizedPath": "public/models/tavern_stall_prop.glb",
+      "rawBytes": 3941292,
+      "optimizedBytes": 185164,
+      "reductionPct": 95.3,
+      "mergeReport": null,
+      "telemetry": {
+        "bytes": 185164,
+        "sizeKB": 180.8,
+        "triangles": 6405,
+        "vertices": 5185,
+        "meshes": 1,
+        "materials": 1,
+        "skins": 0,
+        "boneCount": 0,
+        "sockets": {
+          "hips": null,
+          "rightHand": null,
+          "head": null,
+          "spine": null
+        },
+        "animationCount": 0,
+        "clipNames": [],
+        "clips": [],
+        "pbr": {
+          "hasBaseColorMap": true,
+          "hasNormalMap": false,
+          "hasMetallicRoughnessMap": false,
+          "hasEmissiveMap": false
+        },
+        "textures": [
+          {
+            "name": "texture_0",
+            "mimeType": "image/webp",
+            "width": 1024,
+            "height": 1024,
+            "bytes": 102694,
+            "slots": [
+              "baseColor"
+            ]
+          }
+        ],
+        "extensionsUsed": [
+          "EXT_meshopt_compression",
+          "EXT_texture_webp",
+          "KHR_mesh_quantization"
+        ],
+        "bounds": {
+          "min": [
+            -30719,
+            -32767,
+            -20374
+          ],
+          "max": [
+            30719,
+            32767,
+            20374
+          ],
+          "size": [
+            61438,
+            65534,
+            40748
+          ]
+        }
+      },
+      "validation": {
+        "passed": true,
+        "exitCode": 0,
+        "errors": 0,
+        "warnings": 0,
+        "infos": 1,
+        "issues": []
+      }
+    },
+    "shadowfell_rune_pillar": {
+      "key": "shadowfell_rune_pillar",
+      "url": "/models/shadowfell_rune_pillar.glb",
+      "tier": "C",
+      "category": "environment",
+      "role": "prop",
+      "targetHeight": 4.4,
+      "rigged": false,
+      "rigType": null,
+      "pbrProfile": "meshy-7-pbr",
+      "expectedClips": [],
+      "status": "ready",
+      "labelTr": "Gölge Rün Dikilitaşı",
+      "world": "mirror",
+      "optimizeTextureSize": 1024,
+      "missingClips": [],
+      "sourcePath": "raw_models/shadowfell_rune_pillar.glb",
+      "optimizedPath": "public/models/shadowfell_rune_pillar.glb",
+      "rawBytes": 19353396,
+      "optimizedBytes": 216868,
+      "reductionPct": 98.9,
+      "mergeReport": null,
+      "telemetry": {
+        "bytes": 216868,
+        "sizeKB": 211.8,
+        "triangles": 6034,
+        "vertices": 4768,
+        "meshes": 1,
+        "materials": 1,
+        "skins": 0,
+        "boneCount": 0,
+        "sockets": {
+          "hips": null,
+          "rightHand": null,
+          "head": null,
+          "spine": null
+        },
+        "animationCount": 0,
+        "clipNames": [],
+        "clips": [],
+        "pbr": {
+          "hasBaseColorMap": true,
+          "hasNormalMap": true,
+          "hasMetallicRoughnessMap": true,
+          "hasEmissiveMap": false
+        },
+        "textures": [
+          {
+            "name": "texture_0",
+            "mimeType": "image/webp",
+            "width": 1024,
+            "height": 1024,
+            "bytes": 103864,
+            "slots": [
+              "baseColor"
+            ]
+          },
+          {
+            "name": "texture_1",
+            "mimeType": "image/webp",
+            "width": 1024,
+            "height": 1024,
+            "bytes": 42242,
+            "slots": [
+              "metallicRoughness"
+            ]
+          },
+          {
+            "name": "texture_2",
+            "mimeType": "image/webp",
+            "width": 1024,
+            "height": 1024,
+            "bytes": 13154,
+            "slots": [
+              "normal"
+            ]
+          }
+        ],
+        "extensionsUsed": [
+          "EXT_meshopt_compression",
+          "EXT_texture_webp",
+          "KHR_mesh_quantization"
+        ],
+        "bounds": {
+          "min": [
+            -14225,
+            -32767,
+            -14057
+          ],
+          "max": [
+            14225,
+            32767,
+            14057
+          ],
+          "size": [
+            28450,
+            65534,
+            28114
+          ]
+        }
+      },
+      "validation": {
+        "passed": true,
+        "exitCode": 0,
+        "errors": 0,
+        "warnings": 1,
+        "infos": 1,
+        "issues": [
+          "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE,Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations.,1,/meshes/0/primitives/0/material"
+        ]
+      }
+    },
+    "arcane_brazier": {
+      "key": "arcane_brazier",
+      "url": "/models/arcane_brazier.glb",
+      "tier": "C",
+      "category": "environment",
+      "role": "prop",
+      "targetHeight": 1.45,
+      "rigged": false,
+      "rigType": null,
+      "pbrProfile": "meshy-7-pbr",
+      "expectedClips": [],
+      "status": "ready",
+      "labelTr": "Büyülü Ateş Mangalı",
+      "world": "both",
+      "optimizeTextureSize": 1024,
+      "missingClips": [],
+      "sourcePath": "raw_models/arcane_brazier.glb",
+      "optimizedPath": "public/models/arcane_brazier.glb",
+      "rawBytes": 20055412,
+      "optimizedBytes": 265880,
+      "reductionPct": 98.7,
+      "mergeReport": null,
+      "telemetry": {
+        "bytes": 265880,
+        "sizeKB": 259.6,
+        "triangles": 5141,
+        "vertices": 4485,
+        "meshes": 1,
+        "materials": 1,
+        "skins": 0,
+        "boneCount": 0,
+        "sockets": {
+          "hips": null,
+          "rightHand": null,
+          "head": null,
+          "spine": null
+        },
+        "animationCount": 0,
+        "clipNames": [],
+        "clips": [],
+        "pbr": {
+          "hasBaseColorMap": true,
+          "hasNormalMap": true,
+          "hasMetallicRoughnessMap": true,
+          "hasEmissiveMap": false
+        },
+        "textures": [
+          {
+            "name": "texture_0",
+            "mimeType": "image/webp",
+            "width": 1024,
+            "height": 1024,
+            "bytes": 129128,
+            "slots": [
+              "baseColor"
+            ]
+          },
+          {
+            "name": "texture_1",
+            "mimeType": "image/webp",
+            "width": 1024,
+            "height": 1024,
+            "bytes": 62110,
+            "slots": [
+              "metallicRoughness"
+            ]
+          },
+          {
+            "name": "texture_2",
+            "mimeType": "image/webp",
+            "width": 1024,
+            "height": 1024,
+            "bytes": 17482,
+            "slots": [
+              "normal"
+            ]
+          }
+        ],
+        "extensionsUsed": [
+          "EXT_meshopt_compression",
+          "EXT_texture_webp",
+          "KHR_mesh_quantization"
+        ],
+        "bounds": {
+          "min": [
+            -32767,
+            -30559,
+            -29691
+          ],
+          "max": [
+            32767,
+            30559,
+            29691
+          ],
+          "size": [
+            65534,
+            61118,
+            59382
+          ]
+        }
+      },
+      "validation": {
+        "passed": true,
+        "exitCode": 0,
+        "errors": 0,
+        "warnings": 1,
+        "infos": 1,
+        "issues": [
+          "MESH_PRIMITIVE_GENERATED_TANGENT_SPACE,Material requires a tangent space but the mesh primitive does not provide it. Runtime-generated tangent space may be non-portable across implementations.,1,/meshes/0/primitives/0/material"
+        ]
+      }
+    },
+    "destructible_loot_crate": {
+      "key": "destructible_loot_crate",
+      "url": "/models/destructible_loot_crate.glb",
+      "tier": "C",
+      "category": "destructible",
+      "role": "destructible",
+      "targetHeight": 1.05,
+      "rigged": false,
+      "rigType": null,
+      "pbrProfile": "meshy-n1",
+      "expectedClips": [],
+      "status": "ready",
+      "labelTr": "Hazine Sandığı ve Fıçısı",
+      "world": "both",
+      "optimizeTextureSize": 1024,
+      "missingClips": [],
+      "sourcePath": "raw_models/destructible_loot_crate.glb",
+      "optimizedPath": "public/models/destructible_loot_crate.glb",
+      "rawBytes": 3850780,
+      "optimizedBytes": 141020,
+      "reductionPct": 96.3,
+      "mergeReport": null,
+      "telemetry": {
+        "bytes": 141020,
+        "sizeKB": 137.7,
+        "triangles": 3961,
+        "vertices": 3050,
+        "meshes": 1,
+        "materials": 1,
+        "skins": 0,
+        "boneCount": 0,
+        "sockets": {
+          "hips": null,
+          "rightHand": null,
+          "head": null,
+          "spine": null
+        },
+        "animationCount": 0,
+        "clipNames": [],
+        "clips": [],
+        "pbr": {
+          "hasBaseColorMap": true,
+          "hasNormalMap": false,
+          "hasMetallicRoughnessMap": false,
+          "hasEmissiveMap": false
+        },
+        "textures": [
+          {
+            "name": "texture_0",
+            "mimeType": "image/webp",
+            "width": 1024,
+            "height": 1024,
+            "bytes": 90736,
+            "slots": [
+              "baseColor"
+            ]
+          }
+        ],
+        "extensionsUsed": [
+          "EXT_meshopt_compression",
+          "EXT_texture_webp",
+          "KHR_mesh_quantization"
+        ],
+        "bounds": {
+          "min": [
+            -32767,
+            -21466,
+            -21034
+          ],
+          "max": [
+            32767,
+            21466,
+            21034
+          ],
+          "size": [
+            65534,
+            42932,
+            42068
+          ]
+        }
+      },
+      "validation": {
+        "passed": true,
+        "exitCode": 0,
+        "errors": 0,
+        "warnings": 0,
+        "infos": 1,
+        "issues": []
+      }
+    }
+  }
+}
